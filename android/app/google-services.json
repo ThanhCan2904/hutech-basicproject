@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "393137774902",
+    "project_id": "doancoso-d0a42",
+    "storage_bucket": "doancoso-d0a42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393137774902:android:49c08f11610faca791d397",
+        "android_client_info": {
+          "package_name": "com.example.doancoso"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBm0M0tq8Zezs7kfAK_mY7JXVxpQAPTYQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
